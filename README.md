@@ -173,4 +173,3 @@ Full Swagger UI available at `http://localhost:4000/api/docs`
 ## 📄 License
 
 MIT License — © 2026 GrowNova
-
